@@ -80,7 +80,7 @@
 ## Connect With Me
 
 - GitHub: [Enas20Hussein](https://github.com/Enas20Hussein)
-- LinkedIn: add-your-link-here
+- LinkedIn: Enas(https://www.linkedin.com/in/enas-hussein-%F0%9F%87%B5%F0%9F%87%B8-a1897a19a/)
 - Email: add-your-email-here
 
 ---
