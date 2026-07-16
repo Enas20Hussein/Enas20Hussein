@@ -15,7 +15,7 @@ Building scalable, secure, and high-performance web applications using modern Mi
   </a>
 </p>
 
----
+
 
 # 💫 About Me
 
@@ -23,7 +23,7 @@ I'm **Enas Hussein**, a passionate **Full Stack .NET Developer** specializing in
 
 I enjoy transforming business ideas into complete digital solutions through clean architecture, maintainable code, and intuitive user experiences. I continuously improve my skills by working on real-world projects and keeping up with modern development practices.
 
----
+
 
 # 🚀 What I Do
 
@@ -34,7 +34,7 @@ I enjoy transforming business ideas into complete digital solutions through clea
 - 🔹 Integrate frontend and backend into production-ready systems
 - 🔹 Optimize application performance and maintainability
 
----
+
 
 # 💻 Tech Stack
 
@@ -73,7 +73,7 @@ I enjoy transforming business ideas into complete digital solutions through clea
 <img src="https://skillicons.dev/icons?i=git,github,postman,vscode,visualstudio" />
 </p>
 
----
+
 
 # 🌱 Currently Learning
 
@@ -85,7 +85,7 @@ I enjoy transforming business ideas into complete digital solutions through clea
 - Azure
 - CI/CD Pipelines
 
----
+
 
 # ⭐ Featured Projects
 
@@ -93,25 +93,25 @@ I enjoy transforming business ideas into complete digital solutions through clea
 
 A complete Course Management platform built with **ASP.NET Core**, **Angular**, and **SQL Server**, featuring authentication, role management, dashboard analytics, and responsive UI.
 
----
+
 
 ## 📊 Admin Dashboard
 
 A responsive admin dashboard with authentication, role-based authorization, analytics, and REST API integration.
 
----
+
 
 ## 🔐 Authentication & Authorization
 
 Secure authentication and authorization system using **JWT**, **ASP.NET Identity**, and **Role-Based Access Control**.
 
----
+
 
 ## 📦 Full Stack CRUD Application
 
 Production-ready CRUD application following **Clean Architecture**, **Repository Pattern**, and **SOLID Principles**.
 
----
+
 
 # 🏆 GitHub Trophies
 
@@ -121,7 +121,7 @@ Production-ready CRUD application following **Clean Architecture**, **Repository
 
 </p>
 
----
+
 
 # 📊 GitHub Stats
 
@@ -133,7 +133,7 @@ Production-ready CRUD application following **Clean Architecture**, **Repository
 
 </p>
 
----
+
 
 # 🔥 GitHub Streak
 
@@ -143,7 +143,7 @@ Production-ready CRUD application following **Clean Architecture**, **Repository
 
 </p>
 
----
+
 
 # 📈 Contribution Graph
 
@@ -153,7 +153,7 @@ Production-ready CRUD application following **Clean Architecture**, **Repository
 
 </p>
 
----
+
 
 # 🐍 Contribution Snake
 
@@ -165,7 +165,7 @@ Production-ready CRUD application following **Clean Architecture**, **Repository
 
 > **Note:** The snake animation requires a GitHub Action workflow to generate automatically.
 
----
+
 
 # 💼 Development Principles
 
@@ -178,7 +178,7 @@ Production-ready CRUD application following **Clean Architecture**, **Repository
 - ✔ Scalable Applications
 - ✔ Team Collaboration
 
----
+
 
 # 🤝 Connect With Me
 
@@ -198,14 +198,14 @@ Production-ready CRUD application following **Clean Architecture**, **Repository
 
 </p>
 
----
+
 
 # 💬 Favorite Quote
 
 > *"First, solve the problem. Then, write the code."*  
 > **— John Johnson**
 
----
+
 
 <p align="center">
 Thanks for visiting my profile ❤️
