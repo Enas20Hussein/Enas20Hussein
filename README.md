@@ -188,7 +188,7 @@ Production-ready CRUD application following **Clean Architecture**, **Repository
 <img src="https://skillicons.dev/icons?i=github" />
 </a>
 
-<a href="https://www.linkedin.com/in/enas-hussein-a1897a19a/">
+<a href="https://www.linkedin.com/in/enas-hussein-%F0%9F%87%B5%F0%9F%87%B8-a1897a19a/?skipRedirect=true">
 <img src="https://skillicons.dev/icons?i=linkedin" />
 </a>
 
