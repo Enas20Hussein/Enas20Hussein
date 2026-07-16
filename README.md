@@ -9,9 +9,7 @@ Building scalable, secure, and high-performance web applications using modern Mi
   <a href="https://github.com/Enas20Hussein">
     <img src="https://komarev.com/ghpvc/?username=Enas20Hussein&label=Profile%20Views&color=0e75b6&style=flat" />
   </a>
-</p>
 
-<p align="center">
   <a href="https://github.com/Enas20Hussein?tab=followers">
     <img src="https://img.shields.io/github/followers/Enas20Hussein?label=Followers&style=social" />
   </a>
@@ -27,7 +25,7 @@ I enjoy transforming business ideas into complete digital solutions through clea
 
 ---
 
-## 🚀 What I Do
+# 🚀 What I Do
 
 - 🔹 Develop scalable RESTful APIs using ASP.NET Core
 - 🔹 Build responsive Angular applications
@@ -79,17 +77,12 @@ I enjoy transforming business ideas into complete digital solutions through clea
 
 # 🌱 Currently Learning
 
-<<<<<<< HEAD
-- GitHub: [Enas20Hussein](https://github.com/Enas20Hussein)
-- LinkedIn: Enas(https://www.linkedin.com/in/enas-hussein-%F0%9F%87%B5%F0%9F%87%B8-a1897a19a/)
-- Email: add-your-email-here
-=======
 - Advanced ASP.NET Core
 - Clean Architecture
 - Design Patterns
 - Docker
 - Microservices
-- Azure Cloud
+- Azure
 - CI/CD Pipelines
 
 ---
@@ -98,25 +91,25 @@ I enjoy transforming business ideas into complete digital solutions through clea
 
 ## 🎓 Course Management System
 
-A complete Course Management platform built with ASP.NET Core, Angular, and SQL Server featuring authentication, role management, and dashboard analytics.
+A complete Course Management platform built with **ASP.NET Core**, **Angular**, and **SQL Server**, featuring authentication, role management, dashboard analytics, and responsive UI.
 
 ---
 
 ## 📊 Admin Dashboard
 
-Modern responsive admin dashboard with charts, authentication, authorization, and API integration.
+A responsive admin dashboard with authentication, role-based authorization, analytics, and REST API integration.
 
 ---
 
 ## 🔐 Authentication & Authorization
 
-Secure authentication system using JWT, Identity, and Role-Based Authorization.
+Secure authentication and authorization system using **JWT**, **ASP.NET Identity**, and **Role-Based Access Control**.
 
 ---
 
 ## 📦 Full Stack CRUD Application
 
-Production-ready CRUD application following Clean Architecture and Repository Pattern.
+Production-ready CRUD application following **Clean Architecture**, **Repository Pattern**, and **SOLID Principles**.
 
 ---
 
@@ -170,43 +163,36 @@ Production-ready CRUD application following Clean Architecture and Repository Pa
 
 </p>
 
-> **Note:** The snake animation requires a GitHub Action to generate automatically.
+> **Note:** The snake animation requires a GitHub Action workflow to generate automatically.
 
 ---
 
 # 💼 Development Principles
 
-✔ Clean Code
-
-✔ SOLID Principles
-
-✔ Clean Architecture
-
-✔ Responsive Design
-
-✔ REST API Design
-
-✔ Performance Optimization
-
-✔ Scalable Applications
-
-✔ Team Collaboration
+- ✔ Clean Code
+- ✔ SOLID Principles
+- ✔ Clean Architecture
+- ✔ REST API Design
+- ✔ Responsive Design
+- ✔ Performance Optimization
+- ✔ Scalable Applications
+- ✔ Team Collaboration
 
 ---
 
 # 🤝 Connect With Me
 
-<p>
+<p align="left">
 
 <a href="https://github.com/Enas20Hussein">
 <img src="https://skillicons.dev/icons?i=github" />
 </a>
 
-<a href="YOUR_LINKEDIN_URL">
+<a href="https://www.linkedin.com/in/enas-hussein-a1897a19a/">
 <img src="https://skillicons.dev/icons?i=linkedin" />
 </a>
 
-<a href="mailto:YOUR_EMAIL">
+<a href="mailto:YOUR_EMAIL@gmail.com">
 <img src="https://skillicons.dev/icons?i=gmail" />
 </a>
 
@@ -218,15 +204,13 @@ Production-ready CRUD application following Clean Architecture and Repository Pa
 
 > *"First, solve the problem. Then, write the code."*  
 > **— John Johnson**
->>>>>>> 5ade478 (Updates)
 
 ---
 
 <p align="center">
-
-### Thanks for visiting my profile ❤️
-
-*"Building clean code, scalable systems, and modern web experiences."*
-
+Thanks for visiting my profile ❤️
 </p>
 
+<p align="center">
+<b>Building clean code, scalable systems, and modern web experiences.</b>
+</p>
